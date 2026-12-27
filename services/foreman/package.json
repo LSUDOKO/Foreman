@@ -9,7 +9,7 @@
   "dependencies": {
     "@foreman/shared": "workspace:*",
     "hono": "^4.13.0",
-    "viem": "^2.57.0",
+    "viem": "^2.58.15",
     "zod": "^4.6.0",
     "nodemailer": "^10.5.0"
   },
